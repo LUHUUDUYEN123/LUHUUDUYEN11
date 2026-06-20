@@ -1,0 +1,7 @@
+CREATE TABLE Khachhang (
+    Id INT PRIMARY KEY AUTO_INCREMENT,
+    Tendangnhap VARCHAR(50) UNIQUE NOT NULL,
+    Matkhau VARCHAR(255) NOT NULL,
+    Hoten VARCHAR(100) NOT NULL,
+    Sodienthoai VARCHAR(15)
+);
